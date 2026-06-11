@@ -1,0 +1,14 @@
+REPORT OF SCAN OF THE NETWORK
+Objective: 127.0.0.1
+Date & Hour: 2026-06-10 22:26:28
+--------------------------------------------------
+[-] Port 21    : Closed
+[-] Port 22    : Closed
+[-] Port 23    : Closed
+[-] Port 25    : Closed
+[-] Port 80    : Closed
+[-] Port 443   : Closed
+[-] Port 3389  : Closed
+[-] Port 8080  : Closed
+--------------------------------------------------
+Finished scan.
